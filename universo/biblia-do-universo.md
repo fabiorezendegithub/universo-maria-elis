@@ -1,6 +1,6 @@
 # Bíblia do Universo Maria Elis
 
-**Versão:** 1.0.0  
+**Versão:** 1.1.0  
 **Escopo:** referência de produção da primeira aventura e base das futuras histórias.  
 **Atenção:** contém spoilers, informações conhecidas somente pelo autor e mistérios intencionalmente não resolvidos.
 
@@ -34,9 +34,9 @@ Possibilidades para a direção de arte (não são novos fatos narrativos): band
 
 ### 2.3 Referências visuais anteriores
 
-Ilustrações do projeto anterior podem servir de referência, mas serão avaliadas individualmente. A aparência de Maria Elis, Juvanie e Lumi será consolidada em fichas oficiais antes de qualquer arte definitiva. A roupa lilás de Maria Elis e a referência anterior a uma borboleta fantástica são pontos de partida, não um model sheet aprovado. Não reutilizar automaticamente a composição, divisão de cenas, animações ou GIFs antigos.
+Ilustrações do projeto anterior podem servir de referência, mas serão avaliadas individualmente. Maria Elis possui uma [ficha oficial de design v1.0.0](../personagens/maria-elis/ficha-oficial.md) aprovada, com quatro folhas de referência visual e paleta. Juvanie, Lumi e os demais personagens ainda precisam de fichas oficiais antes de qualquer arte definitiva. Não reutilizar automaticamente a composição, divisão de cenas, animações ou GIFs antigos.
 
-O design definitivo de Lumi (criatura originalmente descrita com referência a Butterfree) e da estampa da camiseta está em aberto. Recomenda-se criar um desenho e identidade visual próprios antes da produção/publicação definitiva da HQ.
+O design definitivo de Lumi (criatura originalmente descrita com referência a Butterfree) está em aberto. A camiseta de Maria Elis está aprovada com uma pequena estampa de borboleta genérica, de desenho original. Recomenda-se criar um desenho e identidade visual próprios antes da produção/publicação definitiva da HQ.
 
 ### 2.4 Direção visual por acontecimento
 
@@ -53,7 +53,7 @@ O design definitivo de Lumi (criatura originalmente descrita com referência a B
 | Retorno | São João continua na praia, pois passaram apenas alguns segundos. Amanhecer rosa e dourado na manhã seguinte. |
 | Encerramento | Estrela/ponto roxo sutil da varanda; família, acolhimento e continuidade sugerida. |
 
-As paletas exatas, proporções, roupas, enquadramentos, quantidade de páginas e desenhos definitivos não foram definidos.
+As proporções, roupas e paleta de Maria Elis foram aprovadas na sua ficha. As demais paletas, proporções, roupas, enquadramentos, quantidade de páginas e desenhos definitivos ainda não foram definidos.
 
 ## 3. Cadastro de personagens
 
@@ -61,7 +61,7 @@ Os identificadores permanecem estáveis entre as aventuras. Não atribuir nomes,
 
 | ID | Personagem | Papel e fatos estabelecidos | Aparência ou característica confirmada |
 |---|---|---|---|
-| PER-001 | Maria Elis | Protagonista, 10 anos; filha de Fabio e Juvanie, irmã mais nova de Julia. Adora soltar pipa e ama animais de todas as espécies e épocas. Curiosa, corajosa, determinada, empática e carinhosa; sente medo e age apesar dele. | Menina; referência visual anterior a avaliar. |
+| PER-001 | Maria Elis | Protagonista, 10 anos; filha de Fabio e Juvanie, irmã mais nova de Julia. Adora soltar pipa e ama animais de todas as espécies e épocas. Curiosa, corajosa, determinada, empática e carinhosa; sente medo e age apesar dele. | Menina; design aprovado: cabelo castanho-escuro com cachos fechados, olhos castanhos, camiseta lilás, short jeans, brincos florais e sandálias. Ver [ficha oficial](../personagens/maria-elis/ficha-oficial.md). |
 | PER-002 | Juvanie | Mãe de Maria Elis; já foi escolhida no passado, conhece o fenômeno e Lumi. Tranquila, misteriosa, carinhosa; conhece segredos não revelados. | Mesma personagem do projeto anterior; referência a avaliar. |
 | PER-003 | Fabio | Pai de Maria Elis e Julia; participa da festa, segura a linha da pipa; desconhece as aventuras anteriores de Juvanie e as viagens temporais. | Idade, personalidade além do texto e design pendentes. |
 | PER-004 | Julia | Irmã mais velha, 19 anos; desconhece as aventuras temporais antes do retorno; observa Lumi com espanto e humor. | Design e demais traços pendentes. |
@@ -242,7 +242,7 @@ Referências para consulta em etapas futuras:
 
 ### 10.1 Decisões ainda não tomadas
 
-- Design definitivo de todos os personagens, inclusive espécie/desenho próprios de Lumi e roupa de Maria Elis; a referência textual a Butterfree pertence ao manuscrito original e deverá ser revisitada na etapa de identidade visual.
+- Design definitivo dos demais personagens, inclusive espécie/desenho próprios de Lumi; a referência textual a Butterfree pertence ao manuscrito original e deverá ser revisitada na etapa de identidade visual.
 - Design da casa, ambientes pré-históricos e cósmicos, Pedra do Tempo, portal e equipamentos de Rex.
 - Como proteger as gatinhas dos barulhos dos fogos na adaptação visual, mantendo o momento familiar e o bem-estar dos animais.
 - Paleta final, formato físico, tamanho de página, quantidade de páginas, diagramação, tipografia, capa e dedicatória.
@@ -257,4 +257,4 @@ Referências para consulta em etapas futuras:
 - [Making Comics, Scott McCloud](https://www.scottmccloud.com/2-print/3-mc/index.html) — narrativa visual e composição.
 - [Blambot — Comic Book Grammar & Tradition](https://blambot.com/pages/comic-book-grammar-tradition) — convenções de letreiramento.
 
-Nenhuma imagem ou storyboard é definitivo nesta versão. Manter a consistência e aprovar cada etapa antes de avançar.
+As referências visuais de Maria Elis foram aprovadas; nenhuma página ilustrada ou storyboard é definitivo nesta versão. Manter a consistência e aprovar cada etapa antes de avançar.

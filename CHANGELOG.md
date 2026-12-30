@@ -1,5 +1,14 @@
 # Histórico de alterações
 
+## 1.1.0 — identidade visual de Maria Elis (30/12/2026)
+
+- Aprovação do design artesanal 2D de Maria Elis, com cachos escuros e fechados, camiseta lilás, short jeans, brincos florais e sandálias.
+- Consolidação de quatro folhas aprovadas: design, vistas, expressões faciais e poses.
+- Paleta oficial de referência e regras de continuidade visual na ficha PER-001, versão visual 1.0.0.
+- Atualização da bíblia do universo e do README, sem alteração do texto da aventura (versão editorial 1.0.0).
+- Referências visuais em WebP; nenhuma fotografia real publicada.
+- Próximo personagem: Lumi, em sessão futura.
+
 ## 1.0.0 — consolidação editorial da primeira aventura
 
 - Prólogo: título oficial, nome Juvanie corrigido, São João, quintal de casa próximo à praia; visibilidade progressiva do fenômeno.
