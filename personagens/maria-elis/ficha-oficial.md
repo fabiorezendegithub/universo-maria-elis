@@ -87,4 +87,4 @@ Adaptar a paleta à iluminação de São João, do espaço, dos ambientes pré-h
 
 ## Próxima etapa
 
-Design de Lumi, em sessão futura. Os demais personagens e cenários continuam pendentes.
+Lumi também possui [ficha oficial visual aprovada](../lumi/ficha-oficial.md) e [referência de escala conjunta](../lumi/referencias/escala-maria-elis.webp). Os demais personagens e cenários continuam pendentes; Juvanie é a próxima na ordem inicial.

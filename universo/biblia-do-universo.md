@@ -1,6 +1,6 @@
 # Bíblia do Universo Maria Elis
 
-**Versão:** 1.1.0  
+**Versão:** 1.2.0  
 **Escopo:** referência de produção da primeira aventura e base das futuras histórias.  
 **Atenção:** contém spoilers, informações conhecidas somente pelo autor e mistérios intencionalmente não resolvidos.
 
@@ -34,9 +34,9 @@ Possibilidades para a direção de arte (não são novos fatos narrativos): band
 
 ### 2.3 Referências visuais anteriores
 
-Ilustrações do projeto anterior podem servir de referência, mas serão avaliadas individualmente. Maria Elis possui uma [ficha oficial de design v1.0.0](../personagens/maria-elis/ficha-oficial.md) aprovada, com quatro folhas de referência visual e paleta. Juvanie, Lumi e os demais personagens ainda precisam de fichas oficiais antes de qualquer arte definitiva. Não reutilizar automaticamente a composição, divisão de cenas, animações ou GIFs antigos.
+Ilustrações do projeto anterior podem servir de referência, mas serão avaliadas individualmente. Maria Elis possui uma [ficha oficial de design v1.0.0](../personagens/maria-elis/ficha-oficial.md) aprovada, com quatro folhas de referência visual e paleta. Lumi possui uma [ficha oficial de design v1.0.0](../personagens/lumi/ficha-oficial.md) aprovada, com cinco folhas de referência, escala em relação a Maria Elis e paleta. Juvanie e os demais personagens ainda precisam de fichas oficiais antes de qualquer arte definitiva. Não reutilizar automaticamente a composição, divisão de cenas, animações ou GIFs antigos.
 
-O design definitivo de Lumi (criatura originalmente descrita com referência a Butterfree) está em aberto. A camiseta de Maria Elis está aprovada com uma pequena estampa de borboleta genérica, de desenho original. Recomenda-se criar um desenho e identidade visual próprios antes da produção/publicação definitiva da HQ.
+O design original de Lumi está aprovado, assim como a pequena estampa de borboleta genérica na camiseta de Maria Elis. A menção textual a Butterfree no manuscrito original permanece pendente de alinhamento editorial com o design próprio, sem alterar o texto oficial sem aprovação.
 
 ### 2.4 Direção visual por acontecimento
 
@@ -53,7 +53,7 @@ O design definitivo de Lumi (criatura originalmente descrita com referência a B
 | Retorno | São João continua na praia, pois passaram apenas alguns segundos. Amanhecer rosa e dourado na manhã seguinte. |
 | Encerramento | Estrela/ponto roxo sutil da varanda; família, acolhimento e continuidade sugerida. |
 
-As proporções, roupas e paleta de Maria Elis foram aprovadas na sua ficha. As demais paletas, proporções, roupas, enquadramentos, quantidade de páginas e desenhos definitivos ainda não foram definidos.
+As proporções, roupas e paleta de Maria Elis, bem como o design, escala e paleta de Lumi, foram aprovados nas respectivas fichas. As demais paletas, proporções, roupas, enquadramentos, quantidade de páginas e desenhos definitivos ainda não foram definidos.
 
 ## 3. Cadastro de personagens
 
@@ -67,7 +67,7 @@ Os identificadores permanecem estáveis entre as aventuras. Não atribuir nomes,
 | PER-004 | Julia | Irmã mais velha, 19 anos; desconhece as aventuras temporais antes do retorno; observa Lumi com espanto e humor. | Design e demais traços pendentes. |
 | PER-005 | Gaia | Gatinha da família. | Aparência, idade e características individuais pendentes. |
 | PER-006 | Dinorá | Gatinha da família. | Aparência, idade e características individuais pendentes. |
-| PER-007 | Lumi | Guardiã do Buraco Negro do Capibaribe há milênios; mentora e companheira de Maria Elis. Pode viajar para qualquer época; ensina as primeiras técnicas, depende da menina para achar a passagem até a pedra e guarda o artefato ao fim. | Pequena, roxa, olhos grandes, antenas brilhantes e asas de luz estelar. Desenho e espécie próprios a decidir. |
+| PER-007 | Lumi | Guardiã do Buraco Negro do Capibaribe há milênios; mentora e companheira de Maria Elis. Pode viajar para qualquer época; ensina as primeiras técnicas, depende da menina para achar a passagem até a pedra e guarda o artefato ao fim. | Pequena borboleta cósmica original, roxa, olhos grandes, colarinho lilás, antenas plumosas com estrelas luminosas e quatro asas violeta/lilás com constelações douradas. Possui escala v02 aprovada em relação a Maria Elis. Ver [ficha oficial](../personagens/lumi/ficha-oficial.md). |
 | PER-008 | Rex Turbo | Tiranossauro Rex nascido no futuro (ano 65 milhões d.C.), viajante do tempo e fundador dos Dino-Piratas. Roubou a Pedra do Tempo para salvar sua espécie da extinção; não é malvado, tem grande coração, mas tenta parecer durão. | Gigante, mochila tecnológica; brilho vermelho de intimidação nos olhos, que diminui ao refletir. |
 | PER-009 | Triceratops | Recrutado no passado por Rex Turbo; integrante dos Dino-Piratas do Tempo. | Óculos de piloto; nome e personalidade ainda não definidos. |
 | PER-010 | Velociraptor | Recrutado no passado por Rex Turbo; integrante dos Dino-Piratas do Tempo. | Controle remoto; nome e personalidade ainda não definidos. |
@@ -242,7 +242,7 @@ Referências para consulta em etapas futuras:
 
 ### 10.1 Decisões ainda não tomadas
 
-- Design definitivo dos demais personagens, inclusive espécie/desenho próprios de Lumi; a referência textual a Butterfree pertence ao manuscrito original e deverá ser revisitada na etapa de identidade visual.
+- Design definitivo dos demais personagens. O design próprio de Lumi já está aprovado; a referência textual a Butterfree pertence ao manuscrito original e deverá ser alinhada mediante aprovação editorial.
 - Design da casa, ambientes pré-históricos e cósmicos, Pedra do Tempo, portal e equipamentos de Rex.
 - Como proteger as gatinhas dos barulhos dos fogos na adaptação visual, mantendo o momento familiar e o bem-estar dos animais.
 - Paleta final, formato físico, tamanho de página, quantidade de páginas, diagramação, tipografia, capa e dedicatória.
@@ -257,4 +257,4 @@ Referências para consulta em etapas futuras:
 - [Making Comics, Scott McCloud](https://www.scottmccloud.com/2-print/3-mc/index.html) — narrativa visual e composição.
 - [Blambot — Comic Book Grammar & Tradition](https://blambot.com/pages/comic-book-grammar-tradition) — convenções de letreiramento.
 
-As referências visuais de Maria Elis foram aprovadas; nenhuma página ilustrada ou storyboard é definitivo nesta versão. Manter a consistência e aprovar cada etapa antes de avançar.
+As referências visuais de Maria Elis e Lumi foram aprovadas; nenhuma página ilustrada ou storyboard é definitivo nesta versão. Manter a consistência e aprovar cada etapa antes de avançar.

@@ -1,5 +1,14 @@
 # Histórico de alterações
 
+## 1.2.0 — identidade visual de Lumi (30/12/2026)
+
+- Aprovação do design original de Lumi, borboleta cósmica roxa com quatro asas estreladas e antenas luminosas.
+- Consolidação de cinco folhas aprovadas: design, vistas, expressões faciais, poses e escala com Maria Elis (versão 02).
+- Paleta oficial e regras de atuação, movimento e continuidade na ficha PER-007, versão visual 1.0.0.
+- Atualização da bíblia do universo, README e referência cruzada na ficha de Maria Elis, sem alterações narrativas na história editorial 1.0.0.
+- Referências visuais em WebP; a antiga menção textual a Butterfree permanece pendente de alinhamento editorial autorizado.
+- Próxima personagem na ordem inicial: Juvanie.
+
 ## 1.1.0 — identidade visual de Maria Elis (30/12/2026)
 
 - Aprovação do design artesanal 2D de Maria Elis, com cachos escuros e fechados, camiseta lilás, short jeans, brincos florais e sandálias.
