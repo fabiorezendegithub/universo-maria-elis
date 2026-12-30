@@ -1,0 +1,23 @@
+# Histórico de alterações
+
+## 1.0.0 — consolidação editorial da primeira aventura
+
+- Prólogo: título oficial, nome Juvanie corrigido, São João, quintal de casa próximo à praia; visibilidade progressiva do fenômeno.
+- Capítulo 1: continuidade cronológica entre quintal e praia, apresentação da família, ligação do fenômeno com São João e Capibaribe, encontro com Lumi.
+- Capítulo 2: Pedra do Tempo, doença, Dino-Piratas; Rex Turbo nasce no futuro e recruta companheiros no passado.
+- Capítulo 3: viagem à pré-história de cerca de 66,5 milhões de anos atrás; Lumi acompanha Maria Elis; encontro pontual com o filhote de T-Rex.
+- Capítulo 4: renomeado para O Marco Zero do Tempo; introdução da âncora emocional e da aprendizagem de Maria Elis.
+- Capítulo 5: conflito por meio do diálogo, memória do filhote, pulsação sonora da pedra e redução do brilho vermelho dos olhos de Rex Turbo; apenas início de sua reflexão.
+- Capítulo 6: Maria Elis recupera a pedra e retorna poucos segundos depois no presente; a pedra fica com Lumi; Juvanie dá pista sobre seu passado; Fabio e Julia veem Lumi sem entender a situação.
+- Epílogo: a devolução da pedra e a cura do buraco negro ficam para uma aventura futura.
+- Bíblia do universo: consolidação dos fatos canônicos, cronologia, regras, personagens, cenários, artefatos, direção cultural e artística, mistérios e decisões em aberto.
+
+### Revisões globais aprovadas
+
+| ID | Aplicação | Decisão |
+|---|---|---|
+| REV-001 | Capítulo 2 | Doença progressiva; ameaça futura sem prazo exato. |
+| REV-002 | Capítulos 2 e 4 | Lumi revela já no capítulo 2 que recuperou e escondeu a pedra; evita repetir a revelação. |
+| REV-003 | Capítulos 3 e 4 | Duas etapas de viagem: época correta conduzida por Lumi e localização da passagem com a ajuda de Maria Elis. |
+| REV-004 | Capítulos 4 e 5 | Rex rastreia a abertura temporal com tecnologia própria. |
+| REV-005 | Capítulo 4 | Memória de uma visita ao Marco Zero com a família como referência da âncora emocional. |
