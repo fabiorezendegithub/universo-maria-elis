@@ -1,5 +1,15 @@
 # Histórico de alterações
 
+## 1.3.0 — identidade visual de Juvanie (30/12/2026)
+
+- Aprovação do design V04 de Juvanie: físico atlético natural, bochechas discretamente cheias, queixo arredondado, cabelo longo escuro ondulado, óculos avermelhados e vestuário casual.
+- Consolidação de cinco folhas aprovadas: design, vistas, expressões, poses e escala com Maria Elis (V03).
+- Paleta oficial de referência e ficha PER-002, versão visual 1.0.0.
+- Alturas informadas pelo autor: Maria Elis 1,30 m e Juvanie 1,62 m. Na arte, usar a escala estilizada V03 aprovada; Maria Elis chega aproximadamente ao peito de Juvanie.
+- Atualização da bíblia, README e ficha de Maria Elis; nenhuma alteração do texto da aventura.
+- Referências em WebP de alta qualidade, preservando dimensões originais; apenas desenhos, sem publicar fotografias familiares.
+- Próximo personagem: Fabio.
+
 ## 1.2.0 — identidade visual de Lumi (30/12/2026)
 
 - Aprovação do design original de Lumi, borboleta cósmica roxa com quatro asas estreladas e antenas luminosas.

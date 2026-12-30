@@ -3,6 +3,7 @@
 **ID:** PER-001  
 **Versão visual:** 1.0.0  
 **Status:** aprovada pelo autor em 30/12/2026  
+**Altura de referência:** 1,30 m (informada pelo autor)  
 **Aventura inicial:** [A Missão do Buraco Negro](../../aventuras/01-a-missao-do-buraco-negro/historia-oficial.md)
 
 ## Identidade narrativa
@@ -85,6 +86,6 @@ Adaptar a paleta à iluminação de São João, do espaço, dos ambientes pré-h
 - Fotografias familiares não integram o repositório público.
 - Mudanças futuras de roupa ou cabelo devem ser deliberadas e registradas. O comprimento do cabelo solto foi estimado durante o estudo e permanece conforme a arte aprovada.
 
-## Próxima etapa
+## Escalas e próxima etapa
 
-Lumi também possui [ficha oficial visual aprovada](../lumi/ficha-oficial.md) e [referência de escala conjunta](../lumi/referencias/escala-maria-elis.webp). Os demais personagens e cenários continuam pendentes; Juvanie é a próxima na ordem inicial.
+Lumi possui [ficha oficial visual aprovada](../lumi/ficha-oficial.md) e [referência de escala conjunta](../lumi/referencias/escala-maria-elis.webp). Juvanie (1,62 m) possui [ficha oficial visual aprovada](../juvanie/ficha-oficial.md) e [escala conjunta V03](../juvanie/referencias/escala-maria-elis.webp). A cabeça de Maria Elis chega aproximadamente à altura do peito da mãe nesta referência visual estilizada; não usar a arte como régua exata de centímetros. O design visual de Maria Elis permanece v1.0.0, sem alteração de suas folhas aprovadas. Fabio é o próximo personagem; demais personagens e cenários continuam pendentes.
