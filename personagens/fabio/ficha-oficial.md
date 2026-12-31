@@ -91,6 +91,6 @@ Adaptar os tons às condições de iluminação, preservando a identidade cromá
 - Nenhuma fotografia familiar publicada. O figurino é uma referência aprovada; futuras variações exigem decisão consciente.
 - Não atribuir a Fabio conhecimento prévio dos segredos temporais nem antecipar revelações.
 
-## Próxima etapa
+## Escala familiar completa e próxima etapa
 
-Desenvolvimento visual de Julia, seguindo o processo de aprovação antes da arte definitiva.
+Julia (1,58 m) possui [ficha oficial aprovada](../julia/ficha-oficial.md). A [escala familiar completa](../julia/referencias/escala-familia.webp) reúne os quatro integrantes. Fabio e Juvanie permanecem praticamente da mesma altura; Julia é ligeiramente menor e Maria Elis mantém sua escala visual estilizada. Design visual de Fabio permanece v1.0.0. Próximas personagens: Gaia e Dinorá.

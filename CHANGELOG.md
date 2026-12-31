@@ -1,5 +1,15 @@
 # Histórico de alterações
 
+## 1.5.0 — identidade visual de Julia (30/12/2026)
+
+- Design V01 aprovado: 19 anos, corpo magro natural, cabelo ondulado escuro com mechas vermelhas, óculos finos arredondados, aparelho dentário, regata amarela, short escuro e tênis.
+- Personalidade: reservada quando não é chamada, muito comunicativa quando interage, sincera, divertida, de risada alta e fácil.
+- Cinco folhas aprovadas: design, vistas, expressões, poses e escala familiar completa; paleta e ficha PER-004, versão visual 1.0.0.
+- Altura: 1,58 m, ligeiramente menor que Fabio (1,63 m) e Juvanie (1,62 m); preservar a escala visual estilizada de Maria Elis.
+- Bíblia, README e referências cruzadas das fichas familiares atualizadas; história editorial inalterada.
+- WebP nas dimensões originais; nenhuma fotografia pessoal ou captura de rede social publicada.
+- Próximas personagens: Gaia e Dinorá.
+
 ## 1.4.0 — identidade visual de Fabio (30/12/2026)
 
 - Aprovação do design V02 de Fabio: cabelo curto grisalho, óculos retangulares escuros, barba curta, bigode, barriga arredondada e pernas curtas e grossas, físico robusto natural.

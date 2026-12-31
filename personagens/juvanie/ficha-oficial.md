@@ -96,4 +96,4 @@ Adaptar a paleta à luz de São João, ambientes domésticos e futuros cenários
 
 ## Escala familiar e próxima etapa
 
-Fabio (1,63 m) também possui [ficha oficial visual aprovada](../fabio/ficha-oficial.md). A [escala familiar conjunta](../fabio/referencias/escala-familia.webp) mostra Fabio e Juvanie praticamente da mesma altura, com Maria Elis na escala visual estilizada já aprovada. O design visual de Juvanie permanece v1.0.0. Próxima personagem: Julia.
+Fabio (1,63 m) também possui [ficha oficial visual aprovada](../fabio/ficha-oficial.md). A [escala familiar conjunta](../fabio/referencias/escala-familia.webp) mostra Fabio e Juvanie praticamente da mesma altura, com Maria Elis na escala visual estilizada já aprovada. O design visual de Juvanie permanece v1.0.0. Julia (1,58 m) possui [ficha oficial aprovada](../julia/ficha-oficial.md); a [escala familiar completa](../julia/referencias/escala-familia.webp) acrescenta a irmã mais velha, ligeiramente menor que os pais. Próximas personagens: Gaia e Dinorá.
