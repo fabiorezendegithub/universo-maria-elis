@@ -97,4 +97,4 @@ Adaptar os tons à iluminação sem descaracterizar as mechas.
 
 ## Próxima etapa
 
-Desenvolvimento visual de Gaia e Dinorá.
+Gaia possui [ficha oficial visual aprovada](../gaia/ficha-oficial.md). Próxima personagem: Dinorá; depois será definida a escala conjunta das gatinhas com Maria Elis.

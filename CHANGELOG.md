@@ -1,5 +1,15 @@
 # Histórico de alterações
 
+## 1.6.0 — identidade visual de Gaia (31/12/2026)
+
+- Design V01 aprovado: gata tricolor adulta, oito anos, pelagem volumosa com peito branco, manchas alaranjadas e escuras, cauda com ponta escura e olhos verde-dourados.
+- História de adoção e personalidade registradas: três anos na rua antes de ser acolhida, medrosa e curiosa, reservada e afetuosa, gosta de colo, elegante, olhar julgador e impaciência com Dinorá.
+- Quatro folhas aprovadas: design, vistas, nove expressões e seis poses; paleta e ficha PER-005, versão visual 1.0.0.
+- Escala visual conjunta com Dinorá e Maria Elis pendente até concluir o design da segunda gata.
+- Atualização da bíblia, README e ficha de Julia; história editorial inalterada.
+- WebP nas dimensões originais; fotografia de referência não publicada.
+- Próxima personagem: Dinorá.
+
 ## 1.5.0 — identidade visual de Julia (30/12/2026)
 
 - Design V01 aprovado: 19 anos, corpo magro natural, cabelo ondulado escuro com mechas vermelhas, óculos finos arredondados, aparelho dentário, regata amarela, short escuro e tênis.
