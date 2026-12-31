@@ -94,6 +94,6 @@ Adaptar a paleta à luz de São João, ambientes domésticos e futuros cenários
 - Nenhuma fotografia familiar publicada. A roupa é o figurino de referência aprovado, sem excluir futuras variações autorizadas.
 - Não revelar o passado de Juvanie ou transformar mistérios em fatos novos sem autorização do autor.
 
-## Próxima etapa
+## Escala familiar e próxima etapa
 
-Desenvolvimento visual de Fabio, seguindo o mesmo processo de aprovação antes da arte definitiva.
+Fabio (1,63 m) também possui [ficha oficial visual aprovada](../fabio/ficha-oficial.md). A [escala familiar conjunta](../fabio/referencias/escala-familia.webp) mostra Fabio e Juvanie praticamente da mesma altura, com Maria Elis na escala visual estilizada já aprovada. O design visual de Juvanie permanece v1.0.0. Próxima personagem: Julia.

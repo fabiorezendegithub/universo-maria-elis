@@ -1,6 +1,6 @@
 # Bíblia do Universo Maria Elis
 
-**Versão:** 1.3.0  
+**Versão:** 1.4.0  
 **Escopo:** referência de produção da primeira aventura e base das futuras histórias.  
 **Atenção:** contém spoilers, informações conhecidas somente pelo autor e mistérios intencionalmente não resolvidos.
 
@@ -34,7 +34,7 @@ Possibilidades para a direção de arte (não são novos fatos narrativos): band
 
 ### 2.3 Referências visuais anteriores
 
-Ilustrações do projeto anterior podem servir de referência, mas serão avaliadas individualmente. Maria Elis possui uma [ficha oficial de design v1.0.0](../personagens/maria-elis/ficha-oficial.md) aprovada, com quatro folhas de referência visual e paleta. Lumi possui uma [ficha oficial de design v1.0.0](../personagens/lumi/ficha-oficial.md) aprovada, com cinco folhas de referência, escala em relação a Maria Elis e paleta. Juvanie possui uma [ficha oficial de design v1.0.0](../personagens/juvanie/ficha-oficial.md) aprovada, com cinco folhas de referência, escala visual com Maria Elis e paleta. Os demais personagens ainda precisam de fichas oficiais antes de qualquer arte definitiva. Não reutilizar automaticamente a composição, divisão de cenas, animações ou GIFs antigos.
+Ilustrações do projeto anterior podem servir de referência, mas serão avaliadas individualmente. Maria Elis possui uma [ficha oficial de design v1.0.0](../personagens/maria-elis/ficha-oficial.md) aprovada, com quatro folhas de referência visual e paleta. Lumi possui uma [ficha oficial de design v1.0.0](../personagens/lumi/ficha-oficial.md) aprovada, com cinco folhas de referência, escala em relação a Maria Elis e paleta. Juvanie possui uma [ficha oficial de design v1.0.0](../personagens/juvanie/ficha-oficial.md) aprovada, com cinco folhas de referência, escala visual com Maria Elis e paleta. Fabio possui uma [ficha oficial de design v1.0.0](../personagens/fabio/ficha-oficial.md) aprovada, com cinco folhas de referência, escala familiar e paleta. Os demais personagens ainda precisam de fichas oficiais antes de qualquer arte definitiva. Não reutilizar automaticamente a composição, divisão de cenas, animações ou GIFs antigos.
 
 O design original de Lumi está aprovado, assim como a pequena estampa de borboleta genérica na camiseta de Maria Elis. A menção textual a Butterfree no manuscrito original permanece pendente de alinhamento editorial com o design próprio, sem alterar o texto oficial sem aprovação.
 
@@ -53,7 +53,7 @@ O design original de Lumi está aprovado, assim como a pequena estampa de borbol
 | Retorno | São João continua na praia, pois passaram apenas alguns segundos. Amanhecer rosa e dourado na manhã seguinte. |
 | Encerramento | Estrela/ponto roxo sutil da varanda; família, acolhimento e continuidade sugerida. |
 
-As proporções, roupas e paleta de Maria Elis e Juvanie, bem como o design, escala e paleta de Lumi, foram aprovados nas respectivas fichas. Alturas de referência informadas pelo autor: Maria Elis 1,30 m e Juvanie 1,62 m. A [escala visual conjunta V03](../personagens/juvanie/referencias/escala-maria-elis.webp) foi aprovada, com a cabeça de Maria Elis aproximadamente à altura do peito de Juvanie. Preservar essa relação estilizada na HQ, mesmo quando a ilustração não reproduzir exatamente a razão matemática das alturas. As demais paletas, proporções, roupas, enquadramentos, quantidade de páginas e desenhos definitivos ainda não foram definidos.
+As proporções, roupas e paleta de Maria Elis, Juvanie e Fabio, bem como o design, escala e paleta de Lumi, foram aprovados nas respectivas fichas. Alturas de referência informadas pelo autor: Maria Elis 1,30 m, Juvanie 1,62 m e Fabio 1,63 m. A [escala visual conjunta V03](../personagens/juvanie/referencias/escala-maria-elis.webp) foi aprovada, com a cabeça de Maria Elis aproximadamente à altura do peito de Juvanie. Preservar essa relação estilizada na HQ, mesmo quando a ilustração não reproduzir exatamente a razão matemática das alturas. A [escala familiar conjunta](../personagens/fabio/referencias/escala-familia.webp) aprovada reúne os três, com Fabio e Juvanie praticamente da mesma altura. As demais paletas, proporções, roupas, enquadramentos, quantidade de páginas e desenhos definitivos ainda não foram definidos.
 
 ## 3. Cadastro de personagens
 
@@ -63,7 +63,7 @@ Os identificadores permanecem estáveis entre as aventuras. Não atribuir nomes,
 |---|---|---|---|
 | PER-001 | Maria Elis | Protagonista, 10 anos, altura de referência 1,30 m; filha de Fabio e Juvanie, irmã mais nova de Julia. Adora soltar pipa e ama animais de todas as espécies e épocas. Curiosa, corajosa, determinada, empática e carinhosa; sente medo e age apesar dele. | Menina; design aprovado: cabelo castanho-escuro com cachos fechados, olhos castanhos, camiseta lilás, short jeans, brincos florais e sandálias. Ver [ficha oficial](../personagens/maria-elis/ficha-oficial.md). |
 | PER-002 | Juvanie | Mãe de Maria Elis e Julia, altura de referência 1,62 m; já foi escolhida no passado, conhece o fenômeno e Lumi. Tranquila, misteriosa, carinhosa; conhece segredos não revelados. | Design V04 aprovado: físico atlético natural, cabelo longo castanho-escuro ondulado, óculos avermelhados, bochechas discretamente cheias, queixo arredondado, camiseta escura, calça bege e sandálias. Ver [ficha oficial](../personagens/juvanie/ficha-oficial.md). |
-| PER-003 | Fabio | Pai de Maria Elis e Julia; participa da festa, segura a linha da pipa; desconhece as aventuras anteriores de Juvanie e as viagens temporais. | Idade, personalidade além do texto e design pendentes. |
+| PER-003 | Fabio | Pai de Maria Elis e Julia, altura de referência 1,63 m; participa da festa, segura a linha da pipa; desconhece as aventuras anteriores de Juvanie e as viagens temporais. Carinhoso, descontraído e expressivo na atuação aprovada. | Design V02 aprovado: físico robusto natural, barriga arredondada, pernas curtas e grossas, cabelo curto grisalho, óculos escuros retangulares, bigode e barba curta, camiseta amarelo-clara, bermuda cinza-azulada e chinelos. Idade exata pendente. Ver [ficha oficial](../personagens/fabio/ficha-oficial.md). |
 | PER-004 | Julia | Irmã mais velha, 19 anos; desconhece as aventuras temporais antes do retorno; observa Lumi com espanto e humor. | Design e demais traços pendentes. |
 | PER-005 | Gaia | Gatinha da família. | Aparência, idade e características individuais pendentes. |
 | PER-006 | Dinorá | Gatinha da família. | Aparência, idade e características individuais pendentes. |
@@ -257,4 +257,4 @@ Referências para consulta em etapas futuras:
 - [Making Comics, Scott McCloud](https://www.scottmccloud.com/2-print/3-mc/index.html) — narrativa visual e composição.
 - [Blambot — Comic Book Grammar & Tradition](https://blambot.com/pages/comic-book-grammar-tradition) — convenções de letreiramento.
 
-As referências visuais de Maria Elis, Lumi e Juvanie foram aprovadas; nenhuma página ilustrada ou storyboard é definitivo nesta versão. Manter a consistência e aprovar cada etapa antes de avançar.
+As referências visuais de Maria Elis, Lumi, Juvanie e Fabio foram aprovadas; nenhuma página ilustrada ou storyboard é definitivo nesta versão. Manter a consistência e aprovar cada etapa antes de avançar.

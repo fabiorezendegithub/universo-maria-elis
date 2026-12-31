@@ -1,5 +1,15 @@
 # Histórico de alterações
 
+## 1.4.0 — identidade visual de Fabio (30/12/2026)
+
+- Aprovação do design V02 de Fabio: cabelo curto grisalho, óculos retangulares escuros, barba curta, bigode, barriga arredondada e pernas curtas e grossas, físico robusto natural.
+- Consolidação de cinco folhas aprovadas: design, vistas, expressões, poses e escala familiar com Maria Elis e Juvanie.
+- Paleta de referência e ficha PER-003, versão visual 1.0.0.
+- Altura oficial de referência: Fabio 1,63 m, praticamente igual à de Juvanie (1,62 m); preservar a escala visual aprovada de Maria Elis.
+- Atualização da bíblia, README e referências cruzadas de Maria Elis e Juvanie; história editorial inalterada.
+- Referências em WebP de alta qualidade, preservando dimensões originais; nenhuma fotografia familiar publicada.
+- Próxima personagem: Julia.
+
 ## 1.3.0 — identidade visual de Juvanie (30/12/2026)
 
 - Aprovação do design V04 de Juvanie: físico atlético natural, bochechas discretamente cheias, queixo arredondado, cabelo longo escuro ondulado, óculos avermelhados e vestuário casual.
