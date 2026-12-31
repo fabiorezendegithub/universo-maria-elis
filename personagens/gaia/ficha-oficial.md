@@ -2,7 +2,7 @@
 
 **ID:** PER-005  
 **Versão visual:** 1.0.0 (design V01)  
-**Status:** design, vistas, expressões, poses e paleta aprovados em 31/12/2026; escala conjunta pendente  
+**Status:** design, vistas, expressões, poses e paleta aprovados em 31/12/2026; escala com Dinorá e interações aprovadas em 31/12/2026  
 **Idade:** 8 anos  
 **Aventura inicial:** [A Missão do Buraco Negro](../../aventuras/01-a-missao-do-buraco-negro/historia-oficial.md)
 
@@ -75,4 +75,13 @@ Adaptar os tons à iluminação preservando a distribuição das manchas.
 - Design V01, quatro vistas, nove expressões, seis poses e paleta aprovados.
 - Quatro folhas em WebP de alta qualidade, dimensões originais (1536 × 1024, exceto vistas 2172 × 724).
 - A fotografia original permanece fora do repositório público.
-- Escala conjunta com Dinorá e Maria Elis ainda pendente, sem definir tamanho ou peso sem referência. Próxima etapa: design de Dinorá.
+- Escala com Dinorá aprovada: primeira versão, Dinorá cerca de 80% da altura de Gaia quando sentadas; Gaia é maior e mais robusta. A escala das duas com Maria Elis ainda precisa ser definida.
+- Perto de Dinorá, Gaia repousa com um olho aberto, sempre vigilante. Dá petelecos leves, sem garras ou agressividade, quando a filhote invade seu espaço. Preserva sua elegância até nesses momentos.
+
+## Escala e interações conjuntas
+
+![Escala das duas aprovada](../dinora/referencias/escala-gaia.webp)
+
+![Interações finais aprovadas](../dinora/referencias/interacoes-gaia.webp)
+
+Ver [ficha de Dinorá](../dinora/ficha-oficial.md) para regras de continuidade da dupla.

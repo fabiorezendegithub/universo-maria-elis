@@ -1,5 +1,14 @@
 # Histórico de alterações
 
+## 1.7.0 — identidade visual de Dinorá (31/12/2026)
+
+- Design V01 aprovado: gata escaminha de cinco meses, esguia e ágil, pelagem preta e cobre com creme, rosto assimétrico, olhos dourados e orelhas grandes.
+- Personalidade e história de adoção: resgatada de uma caixa na rua antes de completar um mês; elétrica, brincalhona, sociável, não gosta de colo; adora cheiro no cangote, carinho atrás da cabeça e sua bolinha vermelha de Natal.
+- Sete folhas finais aprovadas: design, vistas, expressões revisadas, poses revisadas, primeira escala com Gaia, interações revisadas e paleta. Versões descartadas não publicadas.
+- Regras de atuação: pupilas redondas e dilatadas ao brincar, sono esparramado, contraste entre a elegância de Gaia e o caos de Dinorá; Gaia vigia com um olho aberto e dá petelecos leves quando a filhote invade seu espaço.
+- Escala estilizada com Gaia aprovada (Dinorá cerca de 80% da altura sentada); escala das gatas com Maria Elis ainda pendente.
+- Bíblia, README e ficha de Gaia atualizados; texto da aventura inalterado. Sete de doze personagens com ficha oficial. Apenas ilustrações em WebP, sem fotografias pessoais.
+
 ## 1.6.0 — identidade visual de Gaia (31/12/2026)
 
 - Design V01 aprovado: gata tricolor adulta, oito anos, pelagem volumosa com peito branco, manchas alaranjadas e escuras, cauda com ponta escura e olhos verde-dourados.
