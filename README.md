@@ -7,7 +7,7 @@ Projeto de criação de histórias em quadrinhos de Maria Elis, unindo fantasia,
 **A Missão do Buraco Negro — Uma aventura em Recife... e além!**
 
 - [História oficial — versão 1.0.0](aventuras/01-a-missao-do-buraco-negro/historia-oficial.md): prólogo, seis capítulos e epílogo, com as revisões editoriais aprovadas.
-- [Bíblia do universo — versão 1.7.0](universo/biblia-do-universo.md): fonte de referência para a produção; contém spoilers e informações ainda não reveladas ao leitor.
+- [Bíblia do universo — versão 1.8.0](universo/biblia-do-universo.md): fonte de referência para a produção; contém spoilers e informações ainda não reveladas ao leitor.
 - [Maria Elis — ficha oficial de personagem v1.0.0](personagens/maria-elis/ficha-oficial.md): design, vistas, expressões, poses e paleta aprovados.
 - [Lumi — ficha oficial de personagem v1.0.0](personagens/lumi/ficha-oficial.md): design, vistas, expressões, poses, escala e paleta aprovados.
 - [Juvanie — ficha oficial de personagem v1.0.0](personagens/juvanie/ficha-oficial.md): design, vistas, expressões, poses, escala e paleta aprovados.
@@ -15,6 +15,7 @@ Projeto de criação de histórias em quadrinhos de Maria Elis, unindo fantasia,
 - [Julia — ficha oficial de personagem v1.0.0](personagens/julia/ficha-oficial.md): design, vistas, expressões, poses, escala familiar completa e paleta aprovados.
 - [Gaia — ficha oficial de personagem v1.0.0](personagens/gaia/ficha-oficial.md): design, vistas, expressões, poses e paleta aprovados; escala com Dinorá aprovada.
 - [Dinorá — ficha oficial de personagem v1.0.0](personagens/dinora/ficha-oficial.md): design, vistas, expressões, poses, paleta, escala e interações com Gaia aprovados.
+- [Rex Turbo — ficha oficial de personagem v1.0.0](personagens/rex-turbo/ficha-oficial.md): design V05 amarelo, vistas, expressões, poses, escala, equipamentos e paleta aprovados.
 - [Histórico de alterações](CHANGELOG.md): decisões editoriais e evolução dos documentos.
 
 ## Organização
@@ -72,22 +73,32 @@ universo-maria-elis/
 │   │       ├── vistas.webp
 │   │       ├── expressoes.webp
 │   │       └── poses.webp
-│   └── dinora/
+│   ├── dinora/
+│   │   ├── ficha-oficial.md
+│   │   └── referencias/
+│   │       ├── design-aprovado.webp
+│   │       ├── vistas.webp
+│   │       ├── expressoes.webp
+│   │       ├── poses.webp
+│   │       ├── escala-gaia.webp
+│   │       ├── interacoes-gaia.webp
+│   │       └── paleta.webp
+│   └── rex-turbo/
 │       ├── ficha-oficial.md
 │       └── referencias/
 │           ├── design-aprovado.webp
 │           ├── vistas.webp
 │           ├── expressoes.webp
 │           ├── poses.webp
-│           ├── escala-gaia.webp
-│           ├── interacoes-gaia.webp
+│           ├── escala-maria-elis.webp
+│           ├── equipamentos.webp
 │           └── paleta.webp
 └── aventuras/
     └── 01-a-missao-do-buraco-negro/
         └── historia-oficial.md
 ```
 
-Os diretórios de Maria Elis, Lumi, Juvanie, Fabio, Julia, Gaia e Dinorá reúnem as fichas visuais aprovadas. Os demais diretórios compartilhados, bem como os de roteiro, storyboard, produção artística e publicação de cada aventura, serão criados quando houver conteúdo aprovado para eles.
+Os diretórios de Maria Elis, Lumi, Juvanie, Fabio, Julia, Gaia, Dinorá e Rex Turbo reúnem as fichas visuais aprovadas. Os demais diretórios compartilhados, bem como os de roteiro, storyboard, produção artística e publicação de cada aventura, serão criados quando houver conteúdo aprovado para eles.
 
 ## Processo de produção
 
@@ -102,8 +113,11 @@ Os diretórios de Maria Elis, Lumi, Juvanie, Fabio, Julia, Gaia e Dinorá reúne
   - [x] Julia — ficha visual e escala familiar completa aprovadas
   - [x] Gaia — ficha visual e escala com Dinorá aprovadas
   - [x] Dinorá — ficha visual, escala e interação aprovadas
-  - [ ] Rex Turbo — próximo personagem (proposta)
-  - [ ] Demais personagens
+  - [x] Rex Turbo — ficha visual, escala e equipamentos aprovados
+  - [ ] Triceratops — próximo personagem (proposta)
+  - [ ] Velociraptor
+  - [ ] Plesiossauro
+  - [ ] Filhote de T-Rex
 - [ ] Design dos cenários, objetos e fenômenos
 - [ ] Roteiro para HQ
 - [ ] Storyboard
@@ -121,6 +135,6 @@ Os diretórios de Maria Elis, Lumi, Juvanie, Fabio, Julia, Gaia e Dinorá reúne
 
 ## Versionamento
 
-A história permanece na versão editorial 1.0.0. A bíblia do universo está na versão 1.7.0, incorporando o design de Maria Elis, Lumi, Juvanie, Fabio, Julia, Gaia e Dinorá; as fichas próprias estão na versão visual 1.0.0. A HQ ainda está em pré-produção. Os documentos serão atualizados conforme novas decisões forem aprovadas.
+A história permanece na versão editorial 1.0.0. A bíblia do universo está na versão 1.8.0, incorporando o design de Maria Elis, Lumi, Juvanie, Fabio, Julia, Gaia, Dinorá e Rex Turbo; as fichas próprias estão na versão visual 1.0.0. A HQ ainda está em pré-produção. Os documentos serão atualizados conforme novas decisões forem aprovadas.
 
 Referência sobre organização de versões: [SemVer](https://semver.org/lang/pt-BR/).

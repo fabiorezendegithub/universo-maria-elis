@@ -1,5 +1,14 @@
 # Histórico de alterações
 
+## 1.8.0 — identidade visual de Rex Turbo (31/12/2026)
+
+- Design V05 aprovado: T-Rex original caricaturado, gigante robusto e arredondado, amarelo-dourado, listras e sobrancelhas cobre, focinho e ventre creme, olhos vermelhos.
+- Tecnologia fantástica de formas orgânicas, azul-acinzentado/marfim e luzes verde-menta; mochila, antena, bracelete, projetor, cápsulas e arnês. Funções gerais aprovadas como direção de projeto, mecanismo e conteúdo específico das cápsulas em aberto.
+- Sete folhas aprovadas: design, vistas em amarelo, nove expressões, seis poses, escala com Maria Elis, equipamentos e paleta.
+- Escala artística aprovada: aproximadamente 2,5 vezes a altura de Maria Elis, cerca de 3,25 m como referência (não medida anatômica exata).
+- Atuação: intimidação por presença, enquadramento, rugido e intensidade do brilho vermelho; olhos permanecem vermelhos. Empatia revelada aos poucos, sem redenção imediata nesta aventura. Movimentos grandiosos, gestos delicados.
+- Bíblia, README e ficha de Maria Elis atualizados; texto da aventura inalterado. Oito de doze personagens com ficha oficial; versões descartadas não publicadas.
+
 ## 1.7.0 — identidade visual de Dinorá (31/12/2026)
 
 - Design V01 aprovado: gata escaminha de cinco meses, esguia e ágil, pelagem preta e cobre com creme, rosto assimétrico, olhos dourados e orelhas grandes.
